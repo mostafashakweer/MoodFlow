@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.mood-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 28px;
+  padding: 3rem 2rem;
+  transition: all 0.6s ease;
+  cursor: pointer;
+}
+
+.mood-card:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-20px) scale(1.08);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Mood Backgrounds */
+.mood-happy {
+  background: linear-gradient(135deg, #ff9d6c, #ff6b6b);
+}
+
+.mood-sad {
+  background: linear-gradient(135deg, #1e3a5f, #2d1b3a);
+}
+
+.mood-energetic {
+  background: linear-gradient(135deg, #ff006e, #ffbe0b);
+}
+
+.mood-chill {
+  background: linear-gradient(135deg, #7209b7, #4361ee);
+}
+
+.mood-focused {
+  background: linear-gradient(135deg, #006400, #008000);
+}
+
+.mood-romantic {
+  background: linear-gradient(135deg, #ff4d6d, #c77dff);
+}
+
+.mood-angry {
+  background: linear-gradient(135deg, #8b0000, #000000);
+}
+
+.mood-dreamy {
+  background: linear-gradient(135deg, #1e1b4b, #5b21b6, #9333ea);
+}
+
+.transition-all {
+  transition: all 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* ===== الكلام تحت الإيموجي يكون واضح 100% على أي خلفية ===== */
+.mood-card h3 {
+  font-size: 1.75rem !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;                    /* أبيض ناصع */
+  text-shadow: 
+    0 2px 8px rgba(0,0,0,0.7),                 /* ظل أسود قوي */
+    0 0 20px rgba(0,0,0,0.5);
+  letter-spacing: 1px;
+  margin-top: 12px;
+  text-align: center !important;               /* في النص تمامًا */
+}
+
+/* لو عايز تخليه أكبر على الموبايل والديسكتوب */
+@media (min-width: 768px) {
+  .mood-card h3 {
+    font-size: 2.1rem !important;
+  }
+}
+/* ===== الكلام تحت الإيموجي يكون واضح 100% على أي خلفية ===== */
+.mood-card h3 {
+  font-size: 1.75rem !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  /* أبيض ناصع */
+  text-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.7),
+    /* ظل أسود قوي */
+    0 0 20px rgba(0, 0, 0, 0.5);
+  letter-spacing: 1px;
+  margin-top: 12px;
+  text-align: center !important;
+  /* في النص تمامًا */
+}
+
+/* لو عايز تخليه أكبر على الموبايل والديسكتوب */
+@media (min-width: 768px) {
+  .mood-card h3 {
+    font-size: 2.1rem !important;
+  }
+}
+
+/* Mobile First – أحلى حاجة */
+.mood-card {
+  padding: 3rem 1.5rem !important;
+}
+
+@media (max-width: 640px) {
+  #title {
+    font-size: 3.5rem !important;
+  }
+
+  #current-mood {
+    font-size: 5rem !important;
+  }
+
+  .mood-card .text-8xl {
+    font-size: 4.5rem !important;
+  }
+}
+
